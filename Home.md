@@ -15,3 +15,4 @@ Project template
 * [pugang/minimal-java-webapp-gradle](https://github.com/pugang/minimal-java-webapp-gradle) !3years ago
 * [agaber/java-webapp-template](https://github.com/agaber/java-webapp-template)
 * [JavaでWebアプリケーション〜Gradleでビルド〜](http://yamabuki.jp.net/2013/10/28/gradle-java-web%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/)
+* [Deploy to Wildfly](http://mythosil.hatenablog.com/entry/2014/06/28/221104)
