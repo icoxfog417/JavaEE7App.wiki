@@ -12,6 +12,7 @@ Set proxy for Gradle([20.2. Accessing the web via a proxy](https://gradle.org/do
 About JavaEE
 
 * [Java EEを説明してみる #javaee](http://irof.hateblo.jp/entries/2014/12/02)
+* [JavaEEをはじめよう！](http://qiita.com/tkxlab/items/3c0d4073defacb1215f5)
 
 Project template
 
