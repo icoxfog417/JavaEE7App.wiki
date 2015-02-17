@@ -32,3 +32,7 @@ Tutorial
 About JAX-RS
 
 * [Chapter 3. JAX-RS Application, Resources and Sub-Resources](https://jersey.java.net/documentation/latest/jaxrs-resources.html)
+
+API
+
+* [Rakuten](https://webservice.rakuten.co.jp/api/hoteldetailsearch/)
