@@ -28,3 +28,7 @@ Project template
 Tutorial
 
 * [javaee-samples/javaee7-eclipse](https://github.com/javaee-samples/javaee7-eclipse)
+
+About JAX-RS
+
+* [Chapter 3. JAX-RS Application, Resources and Sub-Resources](https://jersey.java.net/documentation/latest/jaxrs-resources.html)
