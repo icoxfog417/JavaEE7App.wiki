@@ -9,6 +9,10 @@ Set proxy for Gradle([20.2. Accessing the web via a proxy](https://gradle.org/do
 
 [About Gradle](http://qiita.com/vvakame/items/83366fbfa47562fafbf4?utm_content=buffer923a3&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
 
+About JavaEE
+
+* [Java EEを説明してみる #javaee](http://irof.hateblo.jp/entries/2014/12/02)
+
 Project template
 
 * [martin-welss/jtrack-ee7](https://github.com/martin-welss/jtrack-ee7)
@@ -16,3 +20,4 @@ Project template
 * [agaber/java-webapp-template](https://github.com/agaber/java-webapp-template)
 * [JavaでWebアプリケーション〜Gradleでビルド〜](http://yamabuki.jp.net/2013/10/28/gradle-java-web%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/)
 * [Deploy to Wildfly](http://mythosil.hatenablog.com/entry/2014/06/28/221104)
+
