@@ -17,8 +17,9 @@ About JavaEE
 * [Java EEを説明してみる #javaee](http://irof.hateblo.jp/entries/2014/12/02)
 * [JavaEEをはじめよう！](http://qiita.com/tkxlab/items/3c0d4073defacb1215f5)
 
-Project template
+Project template and Samples
 
+* [javaee-samples/javaee7-samples](https://github.com/javaee-samples/javaee7-samples)
 * [martin-welss/jtrack-ee7](https://github.com/martin-welss/jtrack-ee7)
 * [pugang/minimal-java-webapp-gradle](https://github.com/pugang/minimal-java-webapp-gradle) !3years ago
 * [agaber/java-webapp-template](https://github.com/agaber/java-webapp-template)
