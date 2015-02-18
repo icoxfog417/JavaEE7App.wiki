@@ -68,5 +68,5 @@ Set proxy for Gradle([20.2. Accessing the web via a proxy](https://gradle.org/do
 ## Jackson (Json parser)
 
 * [Jackson JSON Processor](http://so-zou.jp/software/tech/programming/java/package/json/jackson.htm)
+* [Java：JacksonをつかってJSONを読み込む](http://www.hiihah.info/index.php?Java%EF%BC%9AJackson%E3%82%92%E3%81%A4%E3%81%8B%E3%81%A3%E3%81%A6JSON%E3%82%92%E8%AA%AD%E3%81%BF%E8%BE%BC%E3%82%80)
 * [Jackson使い方メモ](http://qiita.com/opengl-8080/items/b613b9b3bc5d796c840c)
-
