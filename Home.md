@@ -26,6 +26,7 @@ JavaEE Samples
 JSF (and Backing Bean) is view architecture that replaces JSP/Servlet.
 
 * [JSF code sample](https://github.com/javaee-samples/javaee7-samples/tree/master/jsf)
+* [resource access](http://d.hatena.ne.jp/Yosuke_Taka/20111218/1324184626)
 
 ## JAX-RS
 JAX-RS is useful architecture to make RESTful api.
