@@ -37,3 +37,4 @@ About JAX-RS
 API
 
 * [Rakuten](https://webservice.rakuten.co.jp/api/hoteldetailsearch/)
+* [Google Map](https://developers.google.com/maps/documentation/javascript/tutorial?hl=ja)
