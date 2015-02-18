@@ -58,3 +58,6 @@ Set proxy for Gradle([20.2. Accessing the web via a proxy](https://gradle.org/do
 * [agaber/java-webapp-template](https://github.com/agaber/java-webapp-template)
 * [JavaでWebアプリケーション〜Gradleでビルド〜](http://yamabuki.jp.net/2013/10/28/gradle-java-web%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/)
 
+# Lombok
+
+* [Java特有の冗長なコードを簡潔に記述する「Lombok」](http://codezine.jp/article/detail/7274)
