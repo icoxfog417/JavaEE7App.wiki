@@ -47,6 +47,7 @@ Set PATH and GRADLE_HOME.
 Set proxy for Gradle([20.2. Accessing the web via a proxy](https://gradle.org/docs/current/userguide/build_environment.html)). Use `gradle.properties` at `(user directory)/.gradle` (if you don't see the file, please create it).
 
 [Gradle's feature detail](http://qiita.com/vvakame/items/83366fbfa47562fafbf4?utm_content=buffer923a3&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
+[GradleとEclipseを使う場合のTipsをいくつか紹介](http://wadahiro.hatenablog.com/entry/20120321/1332287707#f3)
 
 ## Code templates
 
