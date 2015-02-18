@@ -33,6 +33,9 @@ JAX-RS is useful architecture to make RESTful api.
 
 * [Chapter 3. JAX-RS Application, Resources and Sub-Resources](https://jersey.java.net/documentation/latest/jaxrs-resources.html)
 
+* [Java EE 7 and JAX-RS 2.0](http://orablogs-jp.blogspot.jp/2013/04/java-ee-7-and-jax-rs-20.html)
+* [ClientAPI事始めAdd Star (JAX-RS2.0)](http://d.hatena.ne.jp/gloryof/20130901/1378024599)
+
 # Web API
 
 * [Rakuten](https://webservice.rakuten.co.jp/api/hoteldetailsearch/)
