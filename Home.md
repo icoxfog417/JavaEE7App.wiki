@@ -50,6 +50,7 @@ Set proxy for Gradle([20.2. Accessing the web via a proxy](https://gradle.org/do
 
 ## Code templates
 
+* [Eclipse で Java EE 開発してる人が Gradle の門を叩く](http://create-something.hatenadiary.jp/entry/2014/10/05/205729)
 * [martin-welss/jtrack-ee7](https://github.com/martin-welss/jtrack-ee7)
 * [pugang/minimal-java-webapp-gradle](https://github.com/pugang/minimal-java-webapp-gradle) !3years ago
 * [agaber/java-webapp-template](https://github.com/agaber/java-webapp-template)
