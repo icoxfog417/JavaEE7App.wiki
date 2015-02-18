@@ -61,11 +61,11 @@ Set proxy for Gradle([20.2. Accessing the web via a proxy](https://gradle.org/do
 # Other Libraries
 
 ## Lombok
- 
+
+* [Install](http://projectlombok.org/download.html)
 * [Java特有の冗長なコードを簡潔に記述する「Lombok」](http://codezine.jp/article/detail/7274)
 
 ## Jackson (Json parser)
 
 * [Jackson使い方メモ](http://qiita.com/opengl-8080/items/b613b9b3bc5d796c840c)
 * [JSONICとJacksonのメモ](http://qiita.com/tq_jappy/items/7b79616fd78efe17003e)
-
